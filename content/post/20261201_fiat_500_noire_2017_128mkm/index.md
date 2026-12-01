@@ -15,7 +15,7 @@ aboite = "Manuelle"
 
 apuissance= "69 CV"
 acouleur = "noire"
-prix="7200"
+prix="6900"
 
 +++
 
@@ -52,7 +52,7 @@ Voiture disponible sous 8 jours
 Garantie 6 mois
 
 
-### PRIX : 7200 Euros
+### PRIX : 6900 Euros
 
 
 <!-- more -->
