@@ -3,7 +3,7 @@ title = "PEUGEOT 108 rouge 2017 BOITE AUTO ETG STYLE 72CV"
 description = "PEUGEOT 108 rouge 2017 BOITE AUTO ETG STYLE 72CV"
 tags = [
 ]
-date = "2026-10-26"
+date = "2026-12-14"
 categories = [
     "Voitures"
 ]
