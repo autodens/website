@@ -14,7 +14,7 @@ agaz = "essence"
 aboite = "auto"
 apuissance= "68 CV"
 acouleur = "grise"
-prix="6690"
+prix="6490"
 
 +++
 
@@ -56,7 +56,7 @@ Aucun frais à prévoir
 Disponible sous 8 jours
 
 
-### PRIX : 6690 Euros
+### PRIX : 6490 Euros
 
 
 Garantie 6 mois
