@@ -14,7 +14,7 @@ agaz = "essence"
 aboite = "meca"
 apuissance= "95 CV"
 acouleur = "noire"
-prix="10790"
+prix="10490"
 
 +++
 
@@ -48,7 +48,7 @@ Contrôle technique OK
 Disponible sur parc
 
 
-### PRIX : 10790 Euros
+### PRIX : 10490 Euros
 
 
 Garantie 6 mois
